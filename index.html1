@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travesseiro Ortopédico Cervical — Pague Somente na Entrega</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background-color: #f4f6f9; color: #222; line-height: 1.5; padding: 20px 12px 40px; }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 28px 20px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-weight: bold;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+      letter-spacing: 0.3px;
+    }
+    h1 { font-size: 26px; color: #111; margin-bottom: 12px; line-height: 1.25; }
+    p.sub { font-size: 16px; color: #555; max-width: 640px; margin: 0 auto 22px; }
+    
+    /* Galeria com 2 fotos */
+    .galeria {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .galeria img {
+      flex: 1 1 280px;
+      max-width: 340px;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      object-fit: cover;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    }
+
+    /* Texto de vendas */
+    .copy-box {
+      max-width: 660px;
+      margin: 0 auto 24px;
+      text-align: left;
+      background: #f9fafb;
+      border-left: 4px solid #1a9e3f;
+      border-radius: 8px;
+      padding: 18px 20px;
+      color: #333;
+      font-size: 15px;
+    }
+    .copy-box p + p {
+      margin-top: 10px;
+    }
+
+    /* Bloco de diferenciais */
+    .diferenciais {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 0 auto 24px;
+      max-width: 680px;
+    }
+    .dif-item {
+      flex: 1 1 190px;
+      background: #f8f9fa;
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+      padding: 14px 12px;
+      text-align: left;
+    }
+    .dif-item strong {
+      display: block;
+      font-size: 14px;
+      color: #111;
+      margin-bottom: 4px;
+    }
+    .dif-item span {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.4;
+      display: block;
+    }
+
+    .sec-titulo {
+      font-size: 18px;
+      font-weight: bold;
+      color: #111;
+      margin-bottom: 12px;
+    }
+
+    ul.beneficios {
+      text-align: left;
+      margin: 0 auto 26px auto;
+      max-width: 560px;
+      list-style: none;
+    }
+    ul.beneficios li {
+      font-size: 15px;
+      margin-bottom: 10px;
+      padding-left: 24px;
+      position: relative;
+      color: #333;
+    }
+    ul.beneficios li::before {
+      content: "✔";
+      color: #2e7d32;
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+    }
+    .garantia-box {
+      max-width: 560px;
+      margin: 0 auto 26px;
+      background: #fff8e1;
+      border: 1px solid #ffe082;
+      color: #6d4c00;
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 14px;
+    }
+    .garantia-box strong {
+      color: #4e3400;
+    }
+    .ofertas-titulo {
+      font-size: 20px;
+      font-weight: bold;
+      color: #111;
+      margin-bottom: 18px;
+    }
+    .grid-ofertas {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .card-oferta {
+      flex: 1 1 300px;
+      border: 2px solid #e0e0e0;
+      border-radius: 12px;
+      padding: 22px 18px;
+      background: #fafafa;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-oferta.destaque {
+      border-color: #1a9e3f;
+      background: #f4fbf6;
+      box-shadow: 0 6px 18px rgba(26, 158, 63, 0.14);
+    }
+    .tag-topo {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1a9e3f;
+      color: #fff;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 12px;
+      border-radius: 12px;
+      white-space: nowrap;
+    }
+    .card-oferta h2 { font-size: 20px; color: #111; margin-bottom: 6px; margin-top: 6px; }
+    .card-oferta .desc { font-size: 14px; color: #555; margin-bottom: 14px; }
+    .preco-antigo { font-size: 14px; color: #888; text-decoration: line-through; margin-bottom: 2px; }
+    .preco { font-size: 32px; font-weight: bold; color: #111; margin-bottom: 4px; }
+    .detalhe-preco { font-size: 13px; color: #2e7d32; font-weight: bold; margin-bottom: 16px; }
+    .btn {
+      display: block;
+      width: 100%;
+      background: #1a9e3f;
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      padding: 15px 16px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: #147a30; }
+    .btn-secundario { background: #2c3e50; }
+    .btn-secundario:hover { background: #1e2b38; }
+    .aviso {
+      font-size: 12px;
+      color: #666;
+      margin-top: 22px;
+    }
+    .footer {
+      font-size: 11px;
+      color: #999;
+      margin-top: 24px;
+      border-top: 1px solid #eee;
+      padding-top: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="badge">DISPONÍVEL PARA SP E SC • PAGUE SOMENTE NA ENTREGA</div>
+    
+    <h1>Durma melhor, acorde com mais conforto e leveza</h1>
+    
+    <p class="sub">
+      O <strong>Travesseiro Ortopédico Revitta</strong> oferece encaixe anatômico para alinhar a coluna cervical durante o sono. <strong>Zero risco: você só paga ao entregador quando receber o produto em mãos.</strong>
+    </p>
+
+    <div class="galeria">
+      <img src="travesseiro-1.jpeg" alt="Travesseiro Ortopédico Cervical na embalagem">
+      <img src="travesseiro-2.jpg" alt="Detalhe anatômico do Travesseiro Ortopédico Cervical">
+    </div>
+
+    <div class="copy-box">
+      <p>O Travesseiro Ortopédico Premium foi desenvolvido com <strong>design ergonômico</strong> que se adapta ao contorno da cabeça, pescoço e ombros, favorecendo o alinhamento correto da coluna cervical durante toda a noite.</p>
+      <p>Feito com <strong>espuma de alta densidade e tecido respirável</strong>, ele oferece suporte firme e confortável, ajudando a reduzir a pressão nos pontos de tensão do pescoço, ombros e costas.</p>
+    </div>
+
+    <div class="diferenciais">
+      <div class="dif-item">
+        <strong>✔ Espuma Perfilada</strong>
+        <span>Encaixe anatômico que acompanha a curvatura do pescoço com efeito de micromassagem.</span>
+      </div>
+      <div class="dif-item">
+        <strong>✔ 12 Pastilhas Magnéticas</strong>
+        <span>Ajuda a relaxar a musculatura dos ombros e da cervical durante a noite.</span>
+      </div>
+      <div class="dif-item">
+        <strong>✔ 12 Pastilhas de Infravermelho</strong>
+        <span>Tecnologia pensada para ampliar a sensação de descanso e conforto ao acordar.</span>
+      </div>
+    </div>
+
+    <div class="sec-titulo">Benefícios principais:</div>
+    <ul class="beneficios">
+      <li>Mantém a coluna alinhada durante toda a noite</li>
+      <li>Ajuda a aliviar tensões e desconfortos no pescoço e ombros</li>
+      <li>Espuma ortopédica de alta qualidade e durabilidade</li>
+      <li>Capa lavável e hipoalergênica, que garante frescor e higiene</li>
+      <li>Ideal para quem busca sono profundo, postura confortável e mais disposição no dia a dia</li>
+      <li><strong>Frete Grátis</strong> para regiões atendidas em SP e SC — pague só na entrega (Pix, dinheiro, débito ou até 12x no cartão)</li>
+    </ul>
+
+    <div class="garantia-box">
+      🛡️ <strong>Garantia de 7 dias:</strong> compre com tranquilidade total — além de pagar apenas ao receber o produto em mãos, você conta com 7 dias de garantia.
+    </div>
+
+    <div class="ofertas-titulo">Escolha seu kit e agende a entrega:</div>
+
+    <div class="grid-ofertas">
+      <!-- Opção 1: 1 Unidade -->
+      <div class="card-oferta">
+        <div>
+          <h2>Kit Individual</h2>
+          <p class="desc">1 Travesseiro Ortopédico Revitta</p>
+          <div class="preco-antigo">De R$ 249,00</div>
+          <div class="preco">R$ 177,00</div>
+          <div class="detalhe-preco">Frete Grátis • Em até 12x na entrega</div>
+        </div>
+        <a class="btn btn-secundario" href="https://entrega.logzz.com.br/pay/memvwzoe2/1-travesseiro-1-vitacaps-rmkt-2" target="_blank" rel="noopener">
+          PEDIR 1 UNIDADE
+        </a>
+      </div>
+
+      <!-- Opção 2: 2 Unidades (Destaque) -->
+      <div class="card-oferta destaque">
+        <div class="tag-topo">MAIS VENDIDO • ECONOMIZE R$ 45</div>
+        <div>
+          <h2>Kit Casal (2 Unidades)</h2>
+          <p class="desc">2 Travesseiros Ortopédicos Revitta</p>
+          <div class="preco-antigo">De R$ 354,00</div>
+          <div class="preco">R$ 309,00</div>
+          <div class="detalhe-preco">R$ 154,50 cada • Frete Grátis na entrega</div>
+        </div>
+        <a class="btn" href="https://entrega.logzz.com.br/pay/memvwzoe2/2-travesseiros-2-vitacaps-309" target="_blank" rel="noopener">
+          PEDIR KIT COM 2 (DESCONTO)
+        </a>
+      </div>
+    </div>
+
+    <p class="aviso">Ao clicar em um dos botões acima, você será direcionado para a página oficial de agendamento para confirmar seu CEP.</p>
+
+    <div class="footer">
+      Página informativa independente. Consulte a disponibilidade de entrega para o seu endereço na próxima tela.
+    </div>
+  </div>
+
+</body>
+</html>
